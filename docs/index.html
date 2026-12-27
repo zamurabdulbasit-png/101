@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Full Cezalı 101 | Resmi Web Sitesi ve İletişim</title>
+  <meta name="description" content="Full Cezalı 101 Android uygulaması resmi tanıtım, ekran görüntüleri, destek, iletişim ve gizlilik politikası sayfası." />
+  <style>
+    :root {
+      --bg: #09090c;
+      --surface: #121217;
+      --card: #191920;
+      --border: #2e2a22;
+      --gold: #d4af37;
+      --gold-bright: #f3d574;
+      --gold-deep: #9e7b1c;
+      --text: #f6f1e3;
+      --muted: #a99f8c;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top, #181510 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    a { color: var(--gold-bright); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(9, 9, 12, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-wrap {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--gold-bright);
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      border: 1.5px solid var(--gold);
+      object-fit: cover;
+    }
+    nav {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 0.92rem;
+    }
+    main {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+      display: grid;
+      gap: 26px;
+    }
+    .hero {
+      background: linear-gradient(145deg, #1b1710 0%, #101015 65%, #09090c 100%);
+      border: 1.5px solid rgba(212, 175, 55, 0.55);
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .hero-banner {
+      width: 100%;
+      display: block;
+      aspect-ratio: 1024 / 500;
+      object-fit: cover;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+    }
+    .hero-body {
+      padding: 28px;
+    }
+    .pill {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--gold-bright);
+      background: rgba(212, 175, 55, 0.14);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      letter-spacing: 0.05em;
+      color: var(--gold-bright);
+      margin-bottom: 10px;
+    }
+    h2 {
+      font-size: 1.3rem;
+      color: var(--gold-bright);
+      margin-bottom: 14px;
+      letter-spacing: 0.03em;
+    }
+    .lead {
+      color: var(--text);
+      max-width: 72ch;
+      font-size: 1rem;
+      margin-bottom: 20px;
+    }
+    .cta-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 10px 20px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.94rem;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); text-decoration: none; opacity: 0.94; }
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: #09090c;
+    }
+    .btn-outline {
+      background: var(--surface);
+      border: 1px solid var(--gold);
+      color: var(--gold-bright);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+    }
+    .card h3 {
+      color: var(--gold);
+      font-size: 1.02rem;
+      margin-bottom: 8px;
+    }
+    .card p, .card li {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+    .card ul {
+      padding-left: 18px;
+      display: grid;
+      gap: 6px;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+    .shot-card {
+      background: var(--card);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      border-radius: 18px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .shot-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      background: #050507;
+      display: block;
+    }
+    .shot-caption {
+      padding: 12px 14px;
+      font-size: 0.9rem;
+      color: var(--gold-bright);
+      font-weight: 600;
+      border-top: 1px solid var(--border);
+    }
+    .contact-box {
+      background: linear-gradient(160deg, #16151c, #101015);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      border-radius: 18px;
+      padding: 26px;
+      display: grid;
+      gap: 14px;
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+    .contact-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+    }
+    .contact-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--gold);
+      margin-bottom: 4px;
+      font-weight: 700;
+    }
+    .contact-value {
+      font-size: 0.96rem;
+      color: var(--text);
+      word-break: break-word;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 20px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <div class="brand">
+        <img src="images/app-icon.png" alt="Full Cezalı 101 ikonu" />
+        <span>FULL CEZALI 101</span>
+      </div>
+      <nav aria-label="Ana menü">
+        <a href="#galeri">Ekran Görüntüleri</a>
+        <a href="#ozellikler">Oyun Özellikleri</a>
+        <a href="#iletisim">İletişim &amp; Destek</a>
+        <a href="privacy-policy.html">Gizlilik Politikası</a>
+        <a href="delete-account.html">Veri Silme</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img class="hero-banner" src="images/feature-graphic.png" alt="Full Cezalı 101 resmi tanıtım görseli" />
+      <div class="hero-body">
+        <span class="pill">Android &bull; Ücretsiz &bull; Reklamsız</span>
+        <h1>FULL CEZALI 101</h1>
+        <p class="lead">
+          Siyah-altın lüks masa tasarımı, yalnızca <strong>Tekli</strong> ve <strong>Eşli Full Cezalı 101</strong> kuralları, 7 ellik oyun akışı, katlamalı/katlamasız seçenekler ve güvenli topluluk kurallarıyla geliştirilmiş Android masa oyunu.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-gold" href="#iletisim">Destek &amp; İletişim</a>
+          <a class="btn btn-outline" href="privacy-policy.html">Gizlilik Politikası</a>
+          <a class="btn btn-outline" href="delete-account.html">Veri Silme Talebi</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeri">
+      <h2>Uygulama Görselleri</h2>
+      <div class="gallery-grid">
+        <figure class="shot-card">
+          <img src="images/arena-showcase.png" alt="Full Cezalı 101 Masa ve Profil Görünümü" />
+          <figcaption class="shot-caption">4 Oyunculu Siyah-Altın Masa &amp; Profil</figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="images/world-showcase.png" alt="Full Cezalı 101 Oyun Dünyası ve Haftalık Şampiyonluk" />
+          <figcaption class="shot-caption">Tekli / Eşli Modlar &amp; Haftalık Şampiyonluk</figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="images/experience-showcase.png" alt="Full Cezalı 101 Sosyal Alan ve Çoklu Ekran Deneyimi" />
+          <figcaption class="shot-caption">Katlanabilir &amp; Tablet Uyumlu Sosyal Deneyim</figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="images/menu-showcase.png" alt="Full Cezalı 101 Ana Menü Tasarımı" />
+          <figcaption class="shot-caption">Altın Taşlı Full Cezalı 101 Ana Menü</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="ozellikler" class="grid">
+      <article class="card">
+        <h3>Sadece Full Cezalı 101</h3>
+        <ul>
+          <li>Tekli ve Eşli Full Cezalı 101 modları</li>
+          <li>7 ellik maç yapısı ve 60 saniye hamle sayacı</li>
+          <li>Katlamalı (101&rarr;102, 5&rarr;6 çift) ve Katlamasız masalar</li>
+          <li>153 ve 7 çift açılışlarında +101 özel ceza kuralı</li>
+          <li>Hatalı açılışta ret ve +101 ceza doğrulaması</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Yardımlı &amp; Yardımsız Modlar</h3>
+        <ul>
+          <li>Yardımlı modda grup önerileri ve işlek taş yardımı</li>
+          <li>Yardımsız modda tamamen manuel puan sayımı</li>
+          <li>Her iki modda da merkezi kural motoru doğrulaması</li>
+          <li>Yatay oyun masası ve dikey sohbet uyumu</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Ücretsiz, Reklamsız ve Güvenli</h3>
+        <ul>
+          <li>Gerçek parayla bahis, jeton satışı veya nakde çevirme yoktur</li>
+          <li>Reklam SDK'sı içermez, reklam kimliği toplamaz</li>
+          <li>IBAN, banka bilgisi ve gerçek para tekliflerine karşı sohbet filtresi</li>
+          <li>18 yaş ve üzeri erişkin kullanıcılar için tasarlanmıştır</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="iletisim" class="contact-box">
+      <div>
+        <h2>Mağaza İletişim ve Destek Bilgileri</h2>
+        <p style="color: var(--muted); font-size: 0.94rem;">
+          Uygulama hakkında sorularınız, teknik destek, şikâyet, itiraz veya gizlilik/veri silme talepleriniz için aşağıdaki resmi iletişim kanallarından ulaşabilirsiniz.
+        </p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <div class="contact-label">Destek E-Posta</div>
+          <div class="contact-value">
+            <a href="mailto:zamurabdulbasit@gmail.com">zamurabdulbasit@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Uygulama İçi Destek</div>
+          <div class="contact-value">Sohbet &rarr; Yöneticiye Yaz (E-posta gerektirmez)</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Yanıt Süresi</div>
+          <div class="contact-value">Genellikle 48 saat içinde</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Uygulama Kimliği</div>
+          <div class="contact-value">com.aistudio.fullcezali101.vtrnqk</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="index.html">Ana Sayfa</a>
+      <a href="privacy-policy.html">Gizlilik Politikası</a>
+      <a href="delete-account.html">Veri ve Hesap Silme</a>
+      <a href="mailto:zamurabdulbasit@gmail.com">E-Posta İletişim</a>
+    </div>
+    <p>&copy; 2026 Full Cezalı 101. Tüm hakları saklıdır. Gerçek para ile oynanmaz ve nakit ödül sunmaz.</p>
+  </footer>
+</body>
+</html>

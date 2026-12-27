@@ -1,0 +1,6 @@
+{
+  "name": "Full Cezalı 101",
+  "description": "Siyah-altın lüks tasarımlı, tekli ve eşli modlara sahip, gerçek zamanlı çevrimiçi Full Cezalı 101 oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
